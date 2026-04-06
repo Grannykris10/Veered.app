@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Coyote on Superstition Mountain",
+    "category": "Wildlife Spots",
+    "city": "Apache Junction",
+    "state": "AZ",
+    "description": "A memorable stop near the Superstition area with desert mystery and wildlife energy."
+  },
+  {
+    "id": 2,
+    "title": "Petrified Forest Stop",
+    "category": "Historical Markers",
+    "city": "Petrified Forest National Park",
+    "state": "AZ",
+    "description": "Ancient fossilized wood and one of the most surreal roadside landscapes in Arizona."
+  },
+  {
+    "id": 3,
+    "title": "Forgotten Pioneer Cemetery",
+    "category": "Cemeteries",
+    "city": "TBD",
+    "state": "AZ",
+    "description": "An old cemetery with local history and unusual roadside appeal."
+  }
+]
